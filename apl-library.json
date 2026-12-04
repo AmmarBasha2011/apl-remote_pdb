@@ -1,0 +1,20 @@
+{
+  "name": "remote_pdb",
+  "package": "remote-pdb",
+  "version": "1.0.0",
+  "title": "مكتبة remote_pdb — مكتبة remote_pdb للغة APL للغة APL",
+  "description": "مكتبة remote_pdb للغة APL. كلمات عربية للغة APL تلف حزمة remote_pdb.",
+  "entry": "remote_pdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "remote-pdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "remote_pdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-remote_pdb"
+}
